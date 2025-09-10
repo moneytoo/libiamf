@@ -135,7 +135,7 @@ else()
     ${DIR_IAMF_DEC_FLAC} ${DIR_IAMF_DEC})
 endif()
 
-target_link_options(${CMAKE_PROJECT_NAME} PRIVATE "-Wl,-z,max-page-size=16384")
+target_link_options(${PROJECT_NAME} PRIVATE "-Wl,-z,max-page-size=16384")
 
 set(IAMF_PUBLIC_HEADER
     ${CMAKE_CURRENT_SOURCE_DIR}/include/IAMF_decoder.h
